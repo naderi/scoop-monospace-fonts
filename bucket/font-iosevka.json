@@ -1,10 +1,10 @@
 {
-    "version": "34.9.0",
+    "version": "34.9.1",
     "description": "Iosevka is an open-source, sans-serif + monospace typeface family, designed for writing code, using in terminals, and preparing technical documents.",
     "homepage": "https://github.com/be5invis/iosevka",
     "license": "SIL OFL 1.1",
-    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.0/PkgTTC-SGr-Iosevka-34.9.0.zip",
-    "hash": "f179bf93214f81120d4d148227cdc05656280efc76f653a66ba65faf0435a123",
+    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.1/PkgTTC-SGr-Iosevka-34.9.1.zip",
+    "hash": "9f408da27df5044f96e1b900b15e0cccfb8cf4b7bb574622e278152a4720da64",
     "installer": {
         "script": [
             ". \"$bucketsdir\\monospace-fonts\\scripts\\font.ps1\"",
