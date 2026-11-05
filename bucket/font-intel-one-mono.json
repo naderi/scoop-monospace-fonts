@@ -1,10 +1,10 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "Intel One Mono, an expressive monospaced font family that’s built with clarity, legibility, and the needs of developers in mind.",
     "homepage": "https://github.com/intel/intel-one-mono",
     "license": "SIL OFL 1.1",
-    "url": "https://github.com/intel/intel-one-mono/releases/download/V1.4.0/ttf.zip",
-    "hash": "54863552d25dcb9c3f5360b296fc980d6e1fbfd02e0d214224e8b78f0a2bccf0",
+    "url": "https://github.com/intel/intel-one-mono/releases/download/V1.5.0/intel-one-mono-ttf.zip",
+    "hash": "56b3e208cc3ed1f49a878782a6b1112c88c5b7b5505928ebfd6f7eeabab2ecdc",
     "pre_install": [
         "Get-ChildItem \"$dir\\ttf\" -File -Recurse | Where-Object { $_.Extension -in '.ttf', '.otf' } | Move-Item -Destination $dir -Force",
         "Get-ChildItem \"$dir\" | Where-Object { $_.Extension -notin '.ttf', '.otf' } | Remove-Item -Recurse -Force"
@@ -29,6 +29,6 @@
     },
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/intel/intel-one-mono/releases/download/V$version/ttf.zip"
+        "url": "https://github.com/intel/intel-one-mono/releases/download/V$version/intel-one-mono-ttf.zip"
     }
 }
